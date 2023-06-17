@@ -14,7 +14,7 @@ However, the decline of railways began in the mid-20th century with the rise of 
 
 In recent years, the Philippine government has recognized the importance of revitalizing the country's railway transportation system. Efforts have been made to rehabilitate existing lines, build new ones, and introduce modern technologies to enhance the efficiency and reliability of rail services.
 
-As of the knowledge cutoff in September 2021, the Philippines has several operational railway lines, including:
+The Philippines has several operational railway lines, including:
 
 1. **LRT-1 (Light Rail Transit Line 1):** Spanning from Baclaran in Parañaque City to Balintawak in Quezon City, LRT-1 serves the Metro Manila area, easing traffic congestion along major roads such as Taft Avenue and EDSA.
 
