@@ -12,17 +12,19 @@ LRT-2 stretches from Santolan in Pasig City to Recto Avenue in Manila, covering 
 
 The line consists of eleven stations, namely:
 
-1. Santolan
-2. Katipunan
-3. Anonas
-4. Cubao
-5. Betty Go-Belmonte
-6. Gilmore
-7. J. Ruiz
-8. V. Mapa
-9. Pureza
-10. Legarda
-11. Recto
+* Recto
+* Legarda
+* Pureza
+* V. Mapa
+* J. Ruiz
+* Gilmore
+* Betty Go-Belmonte
+* Araneta Center-Cubao (LRT)
+* Anonas
+* Katipunan
+* Santolan
+* Marikina
+* Antipolo
 
 These stations are strategically located near major residential, commercial, and educational areas, providing convenient access to various destinations within the line's vicinity.
 
