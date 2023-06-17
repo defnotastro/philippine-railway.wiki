@@ -29,6 +29,11 @@ To get started, simply click on the links above to access the detailed informati
 We hope you find this wiki informative and enjoyable! Happy exploring!
 
 ## License
+The following content is provided under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. This means that you are free to share and adapt the material for any purpose, even commercially, as long as you give appropriate credit, provide a link to the license, and indicate if changes were made.
 
-This wiki is released under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+Please note that while the licensor has made reasonable efforts to provide accurate and up-to-date information, they make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the content. Any reliance you place on such information is therefore strictly at your own risk. In no event will the licensor be liable for any loss or damage, including without limitation indirect or consequential loss or damage, arising from or in connection with the use of this content.
 
+The CC BY 4.0 license does not grant permission to use the licensor's trademarks, logos, or branding without prior written consent.
+By accessing or using this content, you agree to be bound by the terms of the CC BY 4.0 license and this disclaimer.
+
+For more information about the Creative Commons Attribution 4.0 International license, please visit: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
