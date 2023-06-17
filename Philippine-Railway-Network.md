@@ -16,13 +16,13 @@ In recent years, the Philippine government has recognized the importance of revi
 
 # The Philippines has several operational railway lines, including:
 
-1. **LRT-1 (Light Rail Transit Line 1):** Spanning from Baclaran in Parañaque City to Balintawak in Quezon City, LRT-1 serves the Metro Manila area, easing traffic congestion along major roads such as Taft Avenue and EDSA.
+1. [**LRT-1 (Light Rail Transit Line 1):**](https://github.com/defnotastro/philippine-railway/wiki/Light-Rail-Transit---Line-1) Spanning from Baclaran in Parañaque City to Balintawak in Quezon City, LRT-1 serves the Metro Manila area, easing traffic congestion along major roads such as Taft Avenue and EDSA.
 
-2. **LRT-2 (Light Rail Transit Line 2):** Connecting Santolan in Pasig City to Recto Avenue in Manila, LRT-2 provides a convenient means of transportation for residents and commuters in the eastern part of Metro Manila.
+2. [**LRT-2 (Light Rail Transit Line 2):**](https://github.com/defnotastro/philippine-railway/wiki/Light-Rail-Transit---Line-2) Connecting Santolan in Pasig City to Recto Avenue in Manila, LRT-2 provides a convenient means of transportation for residents and commuters in the eastern part of Metro Manila.
 
 3. **MRT-3 (Metro Rail Transit Line 3):** Stretching from North Avenue in Quezon City to Taft Avenue in Pasay City, MRT-3 is a crucial transportation artery traversing Metro Manila and serving thousands of passengers daily.
 
-4. **PNR (Philippine National Railways):** The PNR operates both commuter and long-haul services, with routes extending from Tutuban in Manila to various destinations in Luzon, including Bicol, Central Luzon, and Calabarzon.
+4. [**PNR (Philippine National Railways):**](https://github.com/defnotastro/philippine-railway/wiki/Philippine-National-Railways) The PNR operates both commuter and long-haul services, with routes extending from Tutuban in Manila to various destinations in Luzon, including Bicol, Central Luzon, and Calabarzon.
 
 The Philippine government has also embarked on ambitious railway infrastructure projects to further expand the country's railway network. Notable projects include the Metro Manila Subway, the North-South Commuter Railway, and the Mindanao Railway System.
 
